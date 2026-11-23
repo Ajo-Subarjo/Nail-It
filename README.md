@@ -9,10 +9,10 @@ The goal is simple, complete each challenge as quickly and accurately as possibl
 
 ## Mini-Games
 
-* **Hammer** - Hit the nails before time runs out.
-* **Paint** - Paint the required area of the wall.
-* **Chainsaw** - Cutting log using chainsaw
-* **Measure Tape** Move the measuring tape
+* LV-1 Hammer : Hit the nails before time runs out.
+* LV-2 Paint : Paint the required area of the wall.
+* LV-3 Chainsaw : Cutting log using chainsaw
+* LV-4 Measure : Tape" Move the measuring tape
 
   
 
