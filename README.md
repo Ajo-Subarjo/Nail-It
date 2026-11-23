@@ -1,8 +1,8 @@
-# Mini Game Collection 
+# Build it
 
-A collection of small, fast-paced mini-games inspired by games like **WarioWare** and **Dumb Ways to Die**.
+ a games inspired by games like **WarioWare** and **Dumb Ways to Die**.
 
-The goal is simple: complete each challenge as quickly and accurately as possible.
+The goal is simple, complete each challenge as quickly and accurately as possible.
 
 ![Try IT In Here](https://ajo-subarjo.itch.io/build-it)
 
@@ -14,13 +14,7 @@ The goal is simple: complete each challenge as quickly and accurately as possibl
 * **Chainsaw** - Cutting log using chainsaw
 * **Measure Tape** Move the measuring tape
 
-##  Features
-
-* Fast and simple mini-games
-* Short gameplay sessions
-* Simple controls
-* Different challenges and mechanics
-
+  
 
 ##  Built With
 
